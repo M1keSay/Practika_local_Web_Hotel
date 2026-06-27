@@ -1,0 +1,6 @@
+com\hotel\service\BookingServiceTest.class
+com\hotel\service\HotelServiceTest.class
+com\hotel\HotelBookingApplicationTests.class
+com\hotel\service\AuthServiceTest.class
+com\hotel\controller\HotelControllerTest.class
+com\hotel\model\ModelTests.class
